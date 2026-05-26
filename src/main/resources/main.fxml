@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.studentapp.Controller"
+            prefHeight="500" prefWidth="700">
+
+    <!-- Input Fields -->
+    <children>
+
+        <TextField fx:id="txtName"
+                   layoutX="30" layoutY="30"
+                   promptText="Name"/>
+
+        <TextField fx:id="txtCourse"
+                   layoutX="30" layoutY="70"
+                   promptText="Course"/>
+
+        <TextField fx:id="txtYear"
+                   layoutX="30" layoutY="110"
+                   promptText="Year Level"/>
+
+        <!-- Buttons -->
+        <Button text="Add"
+                layoutX="250" layoutY="30"
+                onAction="#addStudent"/>
+
+        <Button text="Update"
+                layoutX="250" layoutY="70"
+                onAction="#updateStudent"/>
+
+        <Button text="Delete"
+                layoutX="250" layoutY="110"
+                onAction="#deleteStudent"/>
+
+        <Button text="Clear"
+                layoutX="250" layoutY="150"
+                onAction="#clearFields"/>
+
+        <!-- Table -->
+        <TableView fx:id="table"
+                   layoutX="30" layoutY="200"
+                   prefHeight="250" prefWidth="640">
+
+            <columns>
+
+                <TableColumn fx:id="colId" text="ID"/>
+                <TableColumn fx:id="colName" text="Name"/>
+                <TableColumn fx:id="colCourse" text="Course"/>
+                <TableColumn fx:id="colYear" text="Year Level"/>
+
+            </columns>
+
+        </TableView>
+
+    </children>
+
+</AnchorPane>
